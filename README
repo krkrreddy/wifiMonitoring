@@ -1,1 +1,16 @@
 This app is to analyse the usage of wifi(internet) like upload and download data. Monitor health and speed consistently at regular intervals.
+
+first feature branch created on 2025 26 10 - development started 
+
+Goal:
+To optimize the usage plan of home internet and pay only for what I need and use. 
+Reduction in cost
+Protection of environment.
+Go Green
+
+Future plan:
+reduce unnecessary sending of data from my devices such as cookies tracking and further plans to develop browser plugins, smart tv plugins to prevent sending of unnecessary or private or any other unrequired data which is not in my interest to outside network.
+
+commands to check devices connect to home network
+arp -a 
+
